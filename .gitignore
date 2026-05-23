@@ -1,0 +1,16 @@
+# AWS credentials - NEVER commit these
+.aws/
+*.env
+.env
+
+# Generated data files (too large for GitHub)
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Glue temp files
+.sparkStaging/
+env/
